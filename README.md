@@ -33,8 +33,8 @@ I design and build **API-first backends, workflow engines, RPA/ETL pipelines, an
 
 #### 3. Solar PV Engineering Document Automation
 * **Problem:** Eliminate manual errors in generating utility interconnection dossiers (Low & Medium Voltage) complying with Brazilian distributed generation technical standards (NT.020).
-* **Architecture:** Declarative Orchestrator + Strategy engine transforming a single engineering spreadsheet into formatted PDF packages across Docs, Sheets, and Slides — paired with defensive pt-BR parsing utilities and a custom Node.js local bundler (`merge_folders.js`).
-* **Stack:** `Google Apps Script (V8)` · `Google Workspace APIs` · `Node.js`
+* **Architecture:** Declarative Orchestrator + Strategy engine transforming a single engineering spreadsheet into formatted PDF packages across Docs, Sheets, and Slides — paired with defensive pt-BR parsing utilities.
+* **Stack:** `Google Apps Script (V8)` · `Google Workspace APIs` · `JavaScript`
 
 ---
 
